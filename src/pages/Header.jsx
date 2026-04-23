@@ -21,11 +21,11 @@ export const Header = () => {
           creando automatizaciones con Python y Power Platform.
         </p>
 
-        <div className="mt-10 flex gap-4 justify-center">
+        {/*<div className="mt-10 flex gap-4 justify-center">
           <button className="px-8 py-3 bg-indigo-600 text-white font-bold rounded-full hover:bg-indigo-500 transition-all">
             Explorar Sistemas
           </button>
-        </div>
+        </div>*/}
       </div>
 
       {/* Decoración lateral opcional 

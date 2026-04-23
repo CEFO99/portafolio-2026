@@ -16,6 +16,12 @@ export const Skills = () => {
   return (
     <section className="bg-gray-950 py-20">
       <div className="max-w-7xl mx-auto px-6 mb-12">
+        <div className="flex items-center gap-2 mb-4">
+            <span className="h-[1px] w-12 bg-indigo-500"></span>
+            <span className="text-indigo-500 font-mono text-sm tracking-widest uppercase">
+              04. Habilidades
+            </span>
+          </div>
         {/* Encabezado de la sección */}
         <div className="skills-header text-center md:text-left">
           <h2 className="text-4xl md:text-6xl font-bold font-poppins text-white mb-4">

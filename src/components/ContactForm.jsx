@@ -1,16 +1,16 @@
 export const ContactBento = () => {
   return (
-    <section id="contacto" className="py-24 bg-black">
+    <section id="contacto" className="py-24 bg-gray-950">
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
         
         {/* Card Principal: LinkedIn */}
-        <a href="https://linkedin.com/in/tu-usuario" 
+        <a href="https://www.linkedin.com/in/icesarfigueroa/" target="_blank" rel="noopener noreferrer"
            className="md:col-span-2 bg-slate-900/40 border border-slate-800 p-8 rounded-3xl hover:border-indigo-500 transition-all group">
           <div className="flex justify-between items-start">
             <div>
               <p className="text-indigo-400 font-mono text-sm mb-2">// Red Profesional</p>
               <h3 className="text-3xl font-bold text-white">Conectemos en LinkedIn</h3>
-              <p className="text-slate-400 mt-4">Para propuestas laborales o networking sobre arquitectura SAP y Power Platform.</p>
+              <p className="text-slate-400 mt-4">Para propuestas laborales o networking</p>
             </div>
             <div className="bg-indigo-500/10 p-4 rounded-2xl group-hover:bg-indigo-500 transition-colors">
                <svg className="w-8 h-8 text-indigo-500 group-hover:text-white" fill="currentColor" viewBox="0 0 24 24">
@@ -24,14 +24,14 @@ export const ContactBento = () => {
         <div className="bg-slate-900/40 border border-slate-800 p-8 rounded-3xl flex flex-col justify-between">
           <p className="text-slate-500 font-mono text-xs">REPOSITORIOS</p>
           <h4 className="text-white font-bold text-xl mt-4">Explora mi código en GitHub</h4>
-          <a href="#" className="mt-6 text-indigo-400 hover:underline text-sm italic">github.com/cesar_orellana -</a>
+          <a href="https://github.com/CEFO99?tab=repositories" target="_blank" rel="noopener noreferrer" className="mt-6 text-indigo-400 hover:underline text-sm italic">github.com/CEFO99</a>
         </div>
 
         {/* Card: Email Directo */}
         <div className="bg-indigo-600 p-8 rounded-3xl flex flex-col justify-between group cursor-pointer">
           <h4 className="text-white font-bold text-2xl">¿Tienes un proyecto en mente?</h4>
           <p className="text-indigo-100 mt-2 text-sm">Hablemos por correo directamente.</p>
-          <a href="mailto:tu-correo@gmail.com" className="mt-8 bg-white text-indigo-600 text-center py-3 rounded-xl font-bold hover:bg-indigo-50 transition-colors">
+          <a href="mailto:cesarefo21@gmail.com" className="mt-8 bg-white text-indigo-600 text-center py-3 rounded-xl font-bold hover:bg-indigo-50 transition-colors">
             Enviar Email
           </a>
         </div>

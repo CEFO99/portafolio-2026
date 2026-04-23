@@ -53,9 +53,9 @@ export const About = () => {
           </p>
 
           <div className="pt-4 flex flex-wrap gap-4 justify-center md:justify-start">
-            <span className="px-4 py-1.5 rounded-full border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-mono">#SoftwareArchitecture</span>
             <span className="px-4 py-1.5 rounded-full border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-mono">#ProblemSolver</span>
-            <span className="px-4 py-1.5 rounded-full border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-mono">#TechLead</span>
+            <span className="px-4 py-1.5 rounded-full border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-mono">#PythonAutomation</span>
+            <span className="px-4 py-1.5 rounded-full border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-mono">#ProcessOptimization</span>
           </div>
         </div>
 

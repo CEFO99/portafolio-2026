@@ -3,7 +3,7 @@ export const EXPERIENCES = [
     company: "PRODUCTOS ALIMENTICIOS DIANA",
     role: "Analista Relación con el Negocio",
     period: "Julio 2023 — Presente",
-    stack: ["Power Platform", "Jira Administration", "IBP"],
+    stack: ["Power Platform", "Jira Administration", "Process Modeling", "Planisware"],
     achievements: [
       "Soluciones Low-Code (Power Platform): Desarrollo de aplicaciones en Power Apps y flujos automatizados en Power Automate con integración a SharePoint y Microsoft Teams.",
       "Arquitectura de Procesos en Jira: Diseño y configuración desde cero de Workflows complejos, esquemas de permisos y automatizaciones avanzadas en Jira Service Management.",

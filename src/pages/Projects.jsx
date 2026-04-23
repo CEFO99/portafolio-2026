@@ -23,6 +23,12 @@ export const Projects = () => {
       <div className="max-w-7xl mx-auto">
         
         <div className="mb-16 text-center md:text-left">
+          <div className="flex items-center gap-2 mb-4">
+            <span className="h-[1px] w-12 bg-indigo-500"></span>
+            <span className="text-indigo-500 font-mono text-sm tracking-widest uppercase">
+              05. Lo que he hecho
+            </span>
+          </div>
           <h2 className="text-5xl md:text-7xl font-bold text-white mb-6 font-poppins">
             Proyectos<span className="text-indigo-500">_</span>
           </h2>
