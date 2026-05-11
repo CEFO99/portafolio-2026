@@ -45,8 +45,8 @@ export const Experience = () => {
         {/* Nota al pie (Opcional, estilo CV) */}
         <div className="mt-12 flex justify-center md:justify-start">
           <a 
-            href="/cv-cesar-figueroa.pdf" 
-            download="cv-cesar-figueroa.pdf"
+            href="/Cesar-Figueroa-Power-Platform-Developer.pdf" 
+            download="Cesar-Figueroa-Power-Platform-Developer.pdf"
             target="_blank"
             className="px-6 py-3 border border-indigo-500 text-indigo-400 font-mono text-sm rounded hover:bg-indigo-500/10 transition-all"
           >

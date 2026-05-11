@@ -5,7 +5,7 @@ export const EXPERIENCES = [
     period: "Julio 2023 — Presente",
     stack: ["Power Platform", "Jira Administration", "Process Modeling", "Planisware"],
     achievements: [
-      "Soluciones Low-Code (Power Platform): Desarrollo de aplicaciones en Power Apps y flujos automatizados en Power Automate con integración a SharePoint y Microsoft Teams.",
+      "Diseño y despliegue de soluciones Low-Code (Power Apps/Automate) que optimizaron el ciclo manuales integrando Dataverse/Sharepoint para una gestión de datos escalable.",
       "Arquitectura de Procesos en Jira: Diseño y configuración desde cero de Workflows complejos, esquemas de permisos y automatizaciones avanzadas en Jira Service Management.",
       "Automatización de flujos de trabajo críticos utilizando Power Automate, reduciendo tiempos de procesamiento manual.",
       "Ejecución de QA Testing para asegurar la estabilidad de nuevas plataformas antes del despliegue productivo.",
